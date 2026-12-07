@@ -184,4 +184,4 @@ visualize_denoising(model, test_loader)
 
 
 ## RESULT
-Include your result here
+Thus, a convolutional autoencoder for image denoising application has been developed.
